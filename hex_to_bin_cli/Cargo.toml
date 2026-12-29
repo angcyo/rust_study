@@ -2,5 +2,6 @@
 name = "hex_to_bin_cli"
 version = "0.1.0"
 edition = "2024"
+homepage = "https://github.com/angcyo/rust_study"
 
 [dependencies]

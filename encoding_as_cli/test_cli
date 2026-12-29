@@ -1,0 +1,6 @@
+#!/bin/bash
+
+# Turn off echo
+set +x
+
+cargo run --package encoding_as_cli -- -d D:/_E/projects/rust/output_test
